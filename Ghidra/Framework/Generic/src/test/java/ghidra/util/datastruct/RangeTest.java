@@ -73,6 +73,13 @@ public class RangeTest extends AbstractGenericTest {
 	}
 
 	@Test
+	public void testGetAsInt() {
+		Range r = new Range(-200, 300);
+		assertEquals(-200, r.getMinAsInt());
+		assertEquals(300, r.getMaxAsInt());
+	}
+
+	@Test
 	public void testCompareTo() {
 		Range r;
 		r = new Range(Integer.MIN_VALUE, Integer.MAX_VALUE);
